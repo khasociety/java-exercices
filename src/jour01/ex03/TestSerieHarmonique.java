@@ -1,7 +1,7 @@
 package jour01.ex03;
 import java.util.Scanner;
 
-public class Main 
+public class TestSerieHarmonique 
 {
     static final int ESSAI_MAX = 5;
     public static void main(String[] args) 
