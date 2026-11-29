@@ -36,10 +36,9 @@ public class TestTriangle {
         System.out.println("Merci d'avoir dessiné ce triangle.");
     }
 
-    /**
-     * Demande la taille avec 3 essais maximum.
-     * @return la taille valide, ou -1 si les 3 essais sont épuisés
-     */
+       //Demande la taille avec 3 essais maximum.
+     //return la taille valide, ou -1 si les 3 essais sont épuisés
+     
     private static int demanderTaille(Scanner sc) {
         for (int essai = 1; essai <= ESSAIS_MAX; essai++) {
             System.out.print("Donner la taille du triangle : ");
