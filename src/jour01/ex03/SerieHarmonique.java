@@ -5,7 +5,7 @@ public class SerieHarmonique {
     private static final int MIN = 1;
     private static final int MAX = 100;
 
-    /** Calcule 1 + 1/2 + ... + 1/n. */
+    
     public static double sommeSerieHarmonique(int n) {
         double somme = 0.0;
         for (int i = 1; i <= n; i++) {
@@ -19,7 +19,7 @@ public class SerieHarmonique {
                 + " est : " + sommeSerieHarmonique(n));
     }
 
-    /** Vrai si n est compris entre 1 et 100. */
+    // Vrai si n est compris entre 1 et 100. 
     public static boolean checkEntier(int n) {
         return n >= MIN && n <= MAX;
     }
