@@ -1,13 +1,23 @@
 package jour03.ex11;
+import java.util.Scanner;
+public class TestChaine 
+{
 
-public class TestChaine {
-
-    public static void main(String[] args) {
-        ChaineInverse chaine = new ChaineInverse("Bonjour");
-        chaine.imprimeChaine();
-        chaine.imprimeChaine(chaine.inverseChaine(chaine.getChaineValue()));
-       // Utilisation de la méthode statique
-      chaine.imprimeChaine(ChaineInverse.ChaineInverseStat("Khadim"));
-    }
+	public static void main(String[] args) 
+	{
+		
+		Scanner clavier = new Scanner(System.in);
+		
+		System.out.print("saisir une chaine > ");
+		String chaine = clavier.nextLine();
+		
+		ChaineInverse x = new ChaineInverse();
+		x.inverseChaine(chaine);
+		x.imprimeChaine();
+		
+		ChaineInverseStat.inverseChaine(chaine);
+		ChaineInverseStat.imprimeChaine();
+		
+		clavier.close();
+	}
 }
-
